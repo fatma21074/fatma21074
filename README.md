@@ -27,6 +27,7 @@
 
 ## 🚀 Featured Projects
 
+<details open>
 | Project | Description | Tech | Links |
 |---|---|---|---|
 | 🏡 **TerraLex** | Real estate transaction management system . | ASP.NET Core, SQL Server | [Live Demo](https://terralex.runasp.net/) |
@@ -34,12 +35,16 @@
 | 🌦 **Weather App** | Responsive weather forecast app using external APIs. | HTML, CSS, JavaScript, REST API | [Live Demo](https://fatma21074.github.io/weather/) |
 | 🎮 **Game Reviews** | Browse and discover games with ratings and reviews. | HTML, CSS, JavaScript | [Live Demo](https://fatma21074.github.io/Game-Reviews/) |
 | 🍽 **Borcelle Restaurant** | Responsive restaurant website. | HTML, CSS, JavaScript | [Live Demo](https://fatma21074.github.io/Food-website/) |
+</details>
 
 ## 📊 GitHub Stats
 
 <p align="center">
   <img height="170" src="https://github-readme-stats.vercel.app/api?username=fatma21074&show_icons=true&theme=tokyonight" />
   <img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=fatma21074&theme=tokyonight" />
+</p>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/fatma21074/fatma21074/output/github-snake.svg" />
 </p>
 
 ## 🌐 Connect With Me
