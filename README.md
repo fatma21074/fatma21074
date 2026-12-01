@@ -28,7 +28,7 @@
 
 | Project | Description | Tech | Links |
 |---|---|---|---|
-| 🏡 **TerraLex** | Real estate transaction management system (graduation project, graded A+). | ASP.NET Core, SQL Server | [Live Demo](https://terralex.runasp.net/) |
+| 🏡 **TerraLex** | Real estate transaction management system . | ASP.NET Core, SQL Server | [Live Demo](https://terralex.runasp.net/) |
 | 🎓 **Andalusia Academy** | Academy platform. I work on the frontend, connected to an ASP.NET Core API. | React, TypeScript, ASP.NET Core | [Live Demo](https://andalusia-academy.runasp.net/) |
 | 🌦 **Weather App** | Responsive weather forecast app using external APIs. | HTML, CSS, JavaScript, REST API | [Live Demo](https://fatma21074.github.io/weather/) |
 | 🎮 **Game Reviews** | Browse and discover games with ratings and reviews. | HTML, CSS, JavaScript | [Live Demo](https://fatma21074.github.io/Game-Reviews/) |
