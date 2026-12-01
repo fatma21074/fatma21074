@@ -24,10 +24,8 @@
 <p align="center">
   <img src="https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" />
 </p>
-
-## 🚀 Featured Projects
-
 <details open>
+<summary><b>🚀 Featured Projects</b></summary>
 | Project | Description | Tech | Links |
 |---|---|---|---|
 | 🏡 **TerraLex** | Real estate transaction management system . | ASP.NET Core, SQL Server | [Live Demo](https://terralex.runasp.net/) |
