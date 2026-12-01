@@ -1,70 +1,56 @@
 <h1 align="center">Hi 👋, I'm Fatma El-zahraa</h1>
-<h3 align="center">Full Stack Developer | UI/UX Enthusiast</h3>
+<h3 align="center">Full Stack .NET Developer | UI/UX Enthusiast</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&pause=1000&color=00C2FF&center=true&vCenter=true&width=600&lines=Full+Stack+Developer;Frontend+Developer;Building+Modern+Web+Apps;Always+Learning+New+Things" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&color=00C2FF&center=true&vCenter=true&width=600&lines=Full+Stack+.NET+Developer;ASP.NET+Core+%26+SQL+Server;React+%26+Angular+Frontends;Always+Learning+New+Things" />
 </p>
 
 ## 🚀 About Me
 
-- 🎓 Computer Science Student
-- 💻 Full Stack Developer
-- 🌱 Currently learning Advanced Backend Concepts
-- 🎨 Interested in UI/UX Design
+- 💼 Full Stack .NET Developer at **El-Okaby Pharmacies**
+- 🎓 Graduate of the Higher Institute of Engineering and Technology (BHI), Beheira
+- 🧩 Building web apps with ASP.NET Core, SQL Server, React and Angular
+- 🌱 Currently learning advanced backend concepts
+- 🎨 Interested in UI/UX design
 - 📫 Reach me: **fatmaelzahraamohamed@gmail.com**
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=fatma21074&show_icons=true&theme=tokyonight" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=fatma21074&theme=tokyonight" />
-</p>
 
 ## 💻 Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,bootstrap,tailwind,react,csharp,dotnet,mysql,git,github,vscode,visualstudio" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,bootstrap,tailwind,react,angular,cs,dotnet,git,github,vscode,visualstudio" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" />
 </p>
 
 ## 🚀 Featured Projects
 
-### 🍽 Restaurant System
-Full Stack Restaurant Ordering System built with ASP.NET Core and SQL Server.
+| Project | Description | Tech | Links |
+|---|---|---|---|
+| 🏡 **TerraLex** | Real estate transaction management system (graduation project, graded A+). | ASP.NET Core, SQL Server | [Live Demo](https://terralex.runasp.net/) |
+| 🎓 **Andalusia Academy** | Academy platform. I work on the frontend, connected to an ASP.NET Core API. | React, TypeScript, ASP.NET Core | [Live Demo](https://andalusia-academy.runasp.net/) |
+| 🌦 **Weather App** | Responsive weather forecast app using external APIs. | HTML, CSS, JavaScript, REST API | [Live Demo](https://fatma21074.github.io/weather/) |
+| 🎮 **Game Reviews** | Browse and discover games with ratings and reviews. | HTML, CSS, JavaScript | [Live Demo](https://fatma21074.github.io/Game-Reviews/) |
+| 🍽 **Borcelle Restaurant** | Responsive restaurant website. | HTML, CSS, JavaScript | [Live Demo](https://fatma21074.github.io/Food-website/) |
 
-### 🌦 Weather App
-Responsive weather forecast application using external APIs.
-
-### 🎮 Game Reviews Platform
-Browse and discover games with ratings and reviews.
-
-### 🎓 Education Management System
-Manage students, instructors and courses efficiently.
-
-## 🏆 GitHub Trophies
+## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=fatma21074&theme=tokyonight&no-frame=true&row=1&column=6" />
-</p>
-
-## 👀 Profile Views
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=fatma21074&label=Profile%20Views&color=0e75b6&style=flat" />
-</p>
-
-## 📈 Contribution Graph
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=fatma21074&theme=tokyo-night" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=fatma21074&show_icons=true&theme=tokyonight" />
+  <img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=fatma21074&theme=tokyonight" />
 </p>
 
 ## 🌐 Connect With Me
 
 <p align="center">
   <a href="https://www.linkedin.com/in/fatma-el-zahraa-mohamed-07087135a">
-    LinkedIn
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="mailto:fatmaelzahraamohamed@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+  <a href="https://github.com/fatma21074">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
 </p>
