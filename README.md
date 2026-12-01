@@ -1,5 +1,6 @@
-<h1 align="center">Hi 👋, I'm Fatma El-zahraa</h1>
-<h3 align="center">Full Stack .NET Developer | UI/UX Enthusiast</h3>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00C2FF,100:1a1b27&height=200&section=header&text=Fatma%20El-zahraa&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20.NET%20Developer&descAlignY=58" />
+</p>
 
 <p align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&color=00C2FF&center=true&vCenter=true&width=600&lines=Full+Stack+.NET+Developer;ASP.NET+Core+%26+SQL+Server;React+Frontends;Always+Learning+New+Things" />
@@ -17,7 +18,7 @@
 ## 💻 Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,bootstrap,tailwind,react,cs,dotnet,git,github,vscode,visualstudio" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,bootstrap,tailwind,react,cs,dotnet,git,github,vscode,visualstudio" />
 </p>
 
 <p align="center">
@@ -53,4 +54,7 @@
   <a href="https://github.com/fatma21074">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
+</p>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00C2FF,100:1a1b27&height=120&section=footer" />
 </p>
