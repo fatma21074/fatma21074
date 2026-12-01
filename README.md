@@ -24,8 +24,8 @@
 <p align="center">
   <img src="https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" />
 </p>
-<details open>
-<summary><b>🚀 Featured Projects</b></summary>
+## 🚀 Featured Projects
+
 | Project | Description | Tech | Links |
 |---|---|---|---|
 | 🏡 **TerraLex** | Real estate transaction management system . | ASP.NET Core, SQL Server | [Live Demo](https://terralex.runasp.net/) |
@@ -33,7 +33,6 @@
 | 🌦 **Weather App** | Responsive weather forecast app using external APIs. | HTML, CSS, JavaScript, REST API | [Live Demo](https://fatma21074.github.io/weather/) |
 | 🎮 **Game Reviews** | Browse and discover games with ratings and reviews. | HTML, CSS, JavaScript | [Live Demo](https://fatma21074.github.io/Game-Reviews/) |
 | 🍽 **Borcelle Restaurant** | Responsive restaurant website. | HTML, CSS, JavaScript | [Live Demo](https://fatma21074.github.io/Food-website/) |
-</details>
 
 ## 📊 GitHub Stats
 
