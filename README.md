@@ -2,7 +2,7 @@
 <h3 align="center">Full Stack .NET Developer | UI/UX Enthusiast</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&color=00C2FF&center=true&vCenter=true&width=600&lines=Full+Stack+.NET+Developer;ASP.NET+Core+%26+SQL+Server;React+%26+Angular+Frontends;Always+Learning+New+Things" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&color=00C2FF&center=true&vCenter=true&width=600&lines=Full+Stack+.NET+Developer;ASP.NET+Core+%26+SQL+Server;React+%26+Frontends;Always+Learning+New+Things" />
 </p>
 
 ## 🚀 About Me
